@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 2</title>
+</head>
+<body>
+  <h1>Exercício 2</h1>
+  <p>Salário final do vendedor = salário fixo + (comissão por carro × nº de carros) + 5% do valor total de vendas</p>
+
+  <label for="salarioFixo">Salário fixo (R$):</label>
+  <input type="number" id="salarioFixo" step="0.01"><br><br>
+
+  <label for="comissaoCarro">Comissão fixa por carro vendido (R$):</label>
+  <input type="number" id="comissaoCarro" step="0.01"><br><br>
+
+  <label for="numCarros">Número de carros vendidos:</label>
+  <input type="number" id="numCarros" step="1"><br><br>
+
+  <label for="totalVendas">Valor total das vendas (R$):</label>
+  <input type="number" id="totalVendas" step="0.01"><br><br>
+
+  <button id="btnCalcular">Calcular</button>
+
+  <p id="resultado"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
